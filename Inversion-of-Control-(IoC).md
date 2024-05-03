@@ -75,4 +75,6 @@ If you've read carefully, you may have noticed the `qualifier` parameter in `Lis
 
 With the provided container handlers, you can implement many things, such as Listeners, as shown in the example, or commands and configurations. However, all of this is already implemented in Jyraf, so you don't need to repeat it. Nevertheless, now you know how to do it yourself.
 
+It's also worth adding that you can annotate a method that doesn't accept any parameters as `@PostConstruct`. In this case, the method will be called immediately after the instance is created. You can also annotate such a method as `@Schedule` to make the method called periodically.
+
 There are 2 important points left that I must mention. Handlers must be registered before calling `scan`. The implementation of `ReactiveContainer` is fully thread-safe. With such a container, many things are implemented inside Jyraf, and most importantly, you will significantly reduce the development time of your plugins.
