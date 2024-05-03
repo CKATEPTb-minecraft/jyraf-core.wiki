@@ -1,4 +1,3 @@
-# Welcome to the jyraf-core wiki!
 Jyraf is another library for Spigot plugins, of which there are many. However, Jyraf has its own features that may interest you. Primarily, Jyraf focuses on performance and covers many aspects that seem familiar today, making development faster, more enjoyable, and higher quality. In a way, Jyraf can be considered a full-fledged framework.
 * [For whom is this made and what do you need to know before starting?](https://github.com/CKATEPTb-minecraft/jyraf-core/wiki/For-whom-is-this-made-and-what-do-you-need-to-know-before-starting%3F)
 * [Getting started - Install as a dependency](https://github.com/CKATEPTb-minecraft/jyraf-core/wiki/Getting-started-%E2%80%90-Install-as-a-dependency)
