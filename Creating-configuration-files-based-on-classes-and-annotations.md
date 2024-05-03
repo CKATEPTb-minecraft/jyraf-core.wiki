@@ -1,12 +1,5 @@
 Configuration files are an integral part of plugin development because every server administrator wants their own customization. However, creating configuration files the way Bukkit suggests burdens developers with a lot of boring and routine code. Coming to our rescue is [SpongePowered/Configurate](https://github.com/SpongePowered/Configurate), so refer to their documentation, and I'll just provide you with an example of usage together with Jyraf.
 ```java
-import dev.ckateptb.minecraft.jyraf.config.yaml.YamlConfig;
-import dev.ckateptb.minecraft.jyraf.container.annotation.Component;
-import org.spongepowered.configurate.objectmapping.meta.Comment;
-import org.spongepowered.configurate.objectmapping.meta.Setting;
-
-import java.io.File;
-
 @Component
 public class ExampleConfiguration extends YamlConfig /*or we can extend from HoconConfig or GsonConfig*/ {
     private String someField = "someField"; // We can simply declare a variable, and its name will be the key in the configuration file.
