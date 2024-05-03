@@ -1,0 +1,3 @@
+As mentioned repeatedly, we've integrated [SpongePowered/Configurate](https://github.com/SpongePowered/Configurate/) into all aspects of Jyraf where it's needed: command serialization, configuration, NoSQL databases. Now it's time to delve into how to work with it more closely.
+
+"In fact, it's so simple that there's nothing much to elaborate on. We have a static utility called `ConfigurationSerializers` where we call `registerSerializer`, passing the class that needs to be serialized and the serializer itself, which we create according to the documentation of [SpongePowered/Configurate](https://github.com/SpongePowered/Configurate/wiki/Type-Serializers). The most important thing is to register the serializer before calling `scan` in your plugin.
