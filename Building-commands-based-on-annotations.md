@@ -36,3 +36,7 @@ public class SudoCommand implements Command {
 }
 ```
 As you can see, all we need to do is add the implementation of the `Command` interface.
+
+It's important to know that commands are processed asynchronously. If you want to synchronize with the main thread, you can use the `SyncScheduler`, which we will discuss later.
+
+By default, commands have a preset error handling format. However, if you want to replace it with your own, use `CommandInjection#setExceptionHandler` before calling `scan` for your plugin.
