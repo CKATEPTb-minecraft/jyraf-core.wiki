@@ -10,7 +10,7 @@ Jyraf is another library for Spigot plugins, of which there are many. However, J
 * [Superior and intuitively understandable serialization](https://github.com/CKATEPTb-minecraft/jyraf-core/wiki/Superior-and-intuitively-understandable-serialization)
 * [User-friendly serialization of Kyori components](https://github.com/CKATEPTb-minecraft/jyraf-core/wiki/User%E2%80%90friendly-serialization-of-Kyori-components)
 * [Inventory as a user interface built on frames](https://github.com/CKATEPTb-minecraft/jyraf-core/wiki/Inventory-as-a-user-interface-built-on-frames)
-* Different colliders and their intersections
+* [Different colliders and their intersections](https://github.com/CKATEPTb-minecraft/jyraf-core/wiki/Different-colliders-and-their-intersections)
 * Thread-safe iterations through chunks with their own lifecycle for anything you desire
 * 100% packet-based entities in a familiar structure for all
 * Addressing needs and other minor functionalities
