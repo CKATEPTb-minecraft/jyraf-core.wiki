@@ -8,7 +8,7 @@
 * [Database integration without leaving the class](https://github.com/CKATEPTb-minecraft/jyraf-core/wiki/Database-integration-without-leaving-the-class)
 * [Superior and intuitively understandable serialization](https://github.com/CKATEPTb-minecraft/jyraf-core/wiki/Superior-and-intuitively-understandable-serialization)
 * [User-friendly serialization of Kyori components](https://github.com/CKATEPTb-minecraft/jyraf-core/wiki/User%E2%80%90friendly-serialization-of-Kyori-components)
-* Inventory as a user interface built on frames
+* [Inventory as a user interface built on frames](https://github.com/CKATEPTb-minecraft/jyraf-core/wiki/Inventory-as-a-user-interface-built-on-frames)
 * Different colliders and their intersections
 * High performance cache
 * Thread-safe iterations through chunks with their own lifecycle for anything you desire
