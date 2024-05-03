@@ -1,3 +1,4 @@
+# The reading order.
 * [For whom is this made and what do you need to know before starting?](https://github.com/CKATEPTb-minecraft/jyraf-core/wiki/For-whom-is-this-made-and-what-do-you-need-to-know-before-starting%3F)
 * [Getting started - Install as a dependency](https://github.com/CKATEPTb-minecraft/jyraf-core/wiki/Getting-started-%E2%80%90-Install-as-a-dependency)
 * [Inversion of Control (IoC)](https://github.com/CKATEPTb-minecraft/jyraf-core/wiki/Inversion-of-Control-(IoC))
