@@ -69,3 +69,19 @@ public class FallEntityGoal extends PacketGoal<PacketEntity> {
     }
 }
 ```
+For `PacketBlock`, everything is absolutely identical.
+```java
+BlockData blockData = material.createBlockData(); // Create BlockData for our type
+// Handle BlockData as you wish
+if (blockData instanceof Directional directional) {
+    directional.setFacing(player.getFacing().getOppositeFace());
+}
+PacketBlock packetBlock = PacketBlock.of(blockData, location); // Create PacketBlock based on our BlockData and Location
+packetBlock.setViewedByEveryone(true); // Allow everyone to see our PacketBlock
+packetBlock.addGoal(...); // Optionally, we can also add a PacketGoal for the block
+Property.VIEW_DISTANCE.apply(packetBlock, 10); // Similarly, we can apply some Properties
+packetBlock.spawn(players); // We can spawn PacketBlock for a list of players or use WorldRepository for PacketBlock
+if (packetBlock instanceof PacketChestBlock chestBlock) { // Similarly to PacketEntity metadata case, we can find out which block this is specifically
+    chestBlock.open(players); // Start the chest opening animation
+}
+```
