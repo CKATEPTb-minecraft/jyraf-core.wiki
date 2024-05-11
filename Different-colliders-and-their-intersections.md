@@ -5,11 +5,11 @@ The collider system might not be familiar to many of you, but it's quite powerfu
         if(sphere.intersects(aabb)) {
             player.sendMessage("Sphere intersects your collider. You saved all the entities inside the sphere.");
         } else {
-            sphere.affectEntities(affectedEntities -> affectedEntities
+            sphere.findEntities()
                     .filter(entity -> entity instanceof LivingEntity)
                     .cast(LivingEntity.class)
                     .doFinally(ignore -> player.sendMessage("We didn't detect your presence inside the sphere; all entities in sphere have been destroyed."))
-                    .subscribe(Entity::remove));
+                    .subscribe(Entity::remove);
         }
 ```
 I don't think I need to explain every line, because everything should be intuitively understandable here. You are familiar with `reactor-core`, right?
